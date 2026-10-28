@@ -33,7 +33,7 @@
             },
             {
               "type": "contact",
-              "text": "/katemacauley-hr",
+              "text": "/linkedin.com/in/\nkatemacauley-hr",
               "x": 24.66,
               "y": 260.306,
               "size": 8.003,
@@ -43,7 +43,7 @@
               "type": "contact",
               "text": "Relocating to Sydney",
               "x": 24.66,
-              "y": 278.467,
+              "y": 292.722,
               "size": 8.003,
               "icon": "location"
             }
@@ -61,79 +61,93 @@
             },
             {
               "type": "bullet",
-              "text": "Strategic HR Business\nPartnering",
+              "text": "Strategic HR Business Partnering",
               "x": 21.477,
-              "y": 336.046,
+              "y": 336.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Organisational Design &\nEffectiveness",
+              "text": "Organisational Development & Effectiveness",
               "x": 21.477,
-              "y": 366.058,
+              "y": 366.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Executive Coaching &\nInfluence",
+              "text": "Executive Coaching & Stakeholder Management",
               "x": 21.477,
-              "y": 396.069,
+              "y": 396.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "HR Transformation & Change\nManagement",
+              "text": "HR Transformation & Change Management",
               "x": 21.477,
-              "y": 426.08,
+              "y": 426.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Talent & Succession Planning",
+              "text": "Talent Management & Succession Planning",
               "x": 21.477,
-              "y": 456.092,
+              "y": 456.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Leadership Development",
+              "text": "Leadership & Talent Development / Learning & Development (L&D)",
               "x": 21.477,
-              "y": 471.097,
+              "y": 486.888,
               "size": 9.003
             },
             {
               "type": "bullet",
               "text": "Performance Management",
               "x": 21.477,
-              "y": 486.103,
+              "y": 531.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "HR Policy & Process\nDevelopment",
+              "text": "HR Policy & Process Development",
               "x": 21.477,
-              "y": 501.109,
+              "y": 546.888,
+              "size": 9.003
+            },
+            {
+              "type": "bullet",
+              "text": "DEI, Culture & Employee Engagement",
+              "x": 21.477,
+              "y": 576.888,
               "size": 9.003
             },
             {
               "type": "bullet",
               "text": "People Analytics",
               "x": 21.477,
-              "y": 531.12,
+              "y": 606.888,
               "size": 9.003
             },
             {
               "type": "bullet",
               "text": "M&A Integration",
               "x": 21.477,
-              "y": 546.126,
+              "y": 621.888,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Employee Relations,\nInternational HR &\nEmployment Compliance",
+              "text": "Employee Relations, International HR & Employment Compliance",
               "x": 21.477,
-              "y": 561.131,
+              "y": 636.888,
+              "size": 9.003
+            },
+            {
+              "type": "bullet",
+              "text": "Workshop Facilitation",
+              "x": 21.477,
+              "y": 681.888,
               "size": 9.003
             }
           ]
@@ -145,23 +159,23 @@
           "blocks": [
             {
               "type": "heading",
-              "text": "ABOUT ME",
+              "text": "PROFILE",
               "x": 165.131,
               "y": 143.351,
               "size": 14
             },
             {
               "type": "paragraph",
-              "text": "Senior People leader experienced across international high-growth technology and FMCG organisations. I partner with executive leaders to build high-performing teams - aligning people strategy with business priorities, org design and navigating change. I enjoy solving problems, thinking strategically and working hands-on with the business.",
+              "text": "Senior People leader experienced across international organisations in the high-growth technology and FMCG industries. I partner with executive leaders to build high-performing teams - aligning people strategy with business priorities, org design and navigating change. I enjoy solving problems, thinking strategically and working hands-on with the business.",
               "x": 166.081,
-              "y": 168.506,
+              "y": 162.606,
               "size": 10.001
             },
             {
               "type": "paragraph",
               "text": "I combine commercial judgement with a genuine care for people, bringing curiosity, challenge and pragmatism to my work. I bring energy, humour and a sense of authenticity to the workplace to foster an environment where engaged employees can perform at their best.",
               "x": 165.131,
-              "y": 241.47,
+              "y": 227.628,
               "size": 10.001
             }
           ]
@@ -173,7 +187,7 @@
               "type": "heading",
               "text": "EXPERIENCE",
               "x": 165.131,
-              "y": 297.228,
+              "y": 276.394,
               "size": 14
             }
           ]
@@ -185,14 +199,21 @@
               "type": "title",
               "text": "Career Break - Travel",
               "x": 163.555,
-              "y": 319.439,
+              "y": 296.649,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "All over the World | January 2026 - Present",
               "x": 163.555,
-              "y": 331.649,
+              "y": 310.905,
+              "size": 10.001
+            },
+            {
+              "type": "paragraph",
+              "text": "Took a planned career break to fulfil a lifelong dream of travelling before relocating to Sydney.",
+              "x": 163.555,
+              "y": 325.16,
               "size": 10.001
             }
           ]
@@ -204,77 +225,70 @@
               "type": "title",
               "text": "Senior HRBP, Engineering, Product & Design",
               "x": 165.131,
-              "y": 356.613,
+              "y": 345.415,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "Miro | July 2024 - January 2026",
               "x": 165.131,
-              "y": 368.823,
+              "y": 359.671,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Partnered directly with C-Suite and VP-level leaders to align operating models, workforce\nstrategy and headcount allocation with core product roadmaps and wider business\nobjectives across 300 employees.",
+              "text": "Partnered directly with C-Suite and VP-level leaders to align operating models, workforce strategy and headcount allocation with core product roadmaps and wider business objectives across 300 employees.",
               "x": 177.078,
-              "y": 387.18,
+              "y": 377.926,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Guided executive leadership through end-to-end organisational restructures and strategic\nshifts. Led the change management strategy for a major organisational restructure,\nretaining key talent and maintaining momentum and engagement.",
+              "text": "Led organisational change and transformation initiatives, including major restructures and acquisition integrations, managing organisational design, talent retention, levelling, cultural alignment and overall change management strategy, retaining key talent and maintaining momentum and engagement.",
               "x": 177.078,
-              "y": 429.946,
+              "y": 420.692,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Led HR integration strategy for acquisitions, managing levelling, compensation mapping,\nculture alignment and retention.",
+              "text": "Designed & facilitated a global management development program scaled to 300+ leaders, driving measurable improvements in management effectiveness and leadership engagement scores.",
               "x": 177.078,
-              "y": 472.712,
+              "y": 477.714,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Redesigned Product & Design career ladders from scratch, establishing standardised job\ntitles, clear progression tracks and consistent evaluation criteria.",
+              "text": "Co-designed and implemented the company-wide talent review process in Workday, establishing consistent talent assessment, calibration and data-driven decision-making across the organisation. Designed & facilitated the enablement.",
               "x": 177.078,
-              "y": 501.223,
+              "y": 520.48,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Co-designed, deployed and enabled the company-wide talent review process in\nWorkday, establishing data-driven calibration and org-wide consistency. Increased\nevidence-based promotions and employee trust in process.",
+              "text": "Redesigned Product & Design career ladders from scratch, establishing standardised job titles, clear progression tracks and consistent evaluation criteria.",
               "x": 177.078,
-              "y": 529.733,
+              "y": 563.246,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "End-to-end designer and sponsor of a global management development program scaled\nto 300+ leaders, driving measurable improvements in management effectiveness and\nleadership engagement scores.",
+              "text": "Established core workforce analytics metrics to inform talent investment decisions, while partnering with HR Operations to eliminate delivery bottlenecks and streamline core HR processes.",
               "x": 177.078,
-              "y": 572.5,
+              "y": 591.757,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Established core workforce analytics metrics to inform talent investment decisions, while\npartnering with HR Operations to eliminate delivery bottlenecks and streamline core HR\nprocesses.",
+              "text": "Partnered with senior leaders on performance management, employee engagement, DE&I and complex employee relations matters, balancing strategic priorities with operational delivery.",
               "x": 177.078,
-              "y": 615.266,
+              "y": 634.523,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Managed complex employee relations issues, performance management cases,\nemployment law compliance, workplace investigations and Workers Council relations.",
+              "text": "Oversaw the day-to-day workload and priorities of an HR Coordinator, providing guidance and support to ensure effective delivery of HR operations and people initiatives.",
               "x": 177.078,
-              "y": 658.032,
-              "size": 10.001
-            },
-            {
-              "type": "bullet",
-              "text": "Fostered an inclusive culture, leading on DEI and Engagement initiatives for the org.",
-              "x": 177.078,
-              "y": 686.543,
+              "y": 677.289,
               "size": 10.001
             }
           ]
@@ -286,35 +300,28 @@
               "type": "title",
               "text": "People Business Partner, EMEA Sales",
               "x": 168.607,
-              "y": 710.507,
+              "y": 711.8,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "Datadog | September 2022 - July 2024",
               "x": 168.607,
-              "y": 722.716,
+              "y": 726.055,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Partnered with EMEA Commercial & Global Mid-Market teams (approx. 250 employees)\nto scale the region by 25%, aligning workforce planning, org design and targeted talent\nacquisition with revenue targets.",
+              "text": "Partnered with EMEA Commercial and Global Mid-Market leadership to develop workforce and talent strategies supporting 25% regional growth, aligning organisational design, capability needs and recruitment priorities with commercial objectives.",
               "x": 180.554,
-              "y": 738.822,
+              "y": 744.31,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Led the Amsterdam office people strategy, including Dutch employment-law compliance,\nmanaging the set up and ongoing operations of the local Works Council.",
+              "text": "Led the Amsterdam office people strategy, including Dutch employment-law compliance, managing the set up and ongoing operations of the local Works Council.",
               "x": 180.554,
-              "y": 781.588,
-              "size": 10.001
-            },
-            {
-              "type": "note",
-              "text": "Continued on next page",
-              "x": 163.555,
-              "y": 811.6,
+              "y": 787.077,
               "size": 10.001
             }
           ]
@@ -330,7 +337,7 @@
         },
         {
           "type": "subtitle",
-          "text": "Strategic Senior HRBP | People Strategy, Transformation & Organisational Design",
+          "text": "Senior People Leader | HR Business Partnering, Talent Strategy & Organisational Design",
           "x": 198.368,
           "y": 84.828,
           "size": 9.206
@@ -351,30 +358,30 @@
             },
             {
               "type": "meta",
-              "text": "MSc Human Resource\nManagement",
+              "text": "MSc Human Resource Management (Merit),",
               "x": 12.322,
-              "y": 213.747,
+              "y": 213.108,
               "size": 9.003
             },
             {
               "type": "paragraph",
               "text": "Glasgow Caledonian University",
               "x": 12.322,
-              "y": 243.008,
+              "y": 241.619,
               "size": 9.003
             },
             {
               "type": "meta",
-              "text": "BA(Hons) Psychology",
+              "text": "BA(Hons) Psychology (2:1),",
               "x": 12.322,
-              "y": 258.013,
+              "y": 255.874,
               "size": 9.003
             },
             {
               "type": "paragraph",
               "text": "University of Strathclyde",
               "x": 12.322,
-              "y": 272.269,
+              "y": 270.13,
               "size": 9.003
             }
           ]
@@ -386,21 +393,21 @@
               "type": "heading",
               "text": "QUALIFICATIONS",
               "x": 12.322,
-              "y": 305.476,
+              "y": 294.385,
               "size": 12.005
             },
             {
               "type": "bullet",
               "text": "CIPD Certified, 2018",
               "x": 16.17,
-              "y": 325.755,
+              "y": 313.641,
               "size": 9.003
             },
             {
               "type": "bullet",
               "text": "Mental health First Aid\ntrained, 2016",
               "x": 16.17,
-              "y": 340.01,
+              "y": 327.896,
               "size": 9.003
             }
           ]
@@ -412,42 +419,42 @@
               "type": "heading",
               "text": "PERSONAL",
               "x": 12.322,
-              "y": 389.394,
+              "y": 366.407,
               "size": 12.005
             },
             {
               "type": "bullet",
-              "text": "Took a career break to travel\nthe world, visited 21 countries\nin 2026",
+              "text": "Took a career break to travel the world, visited 21 countries in 2026",
               "x": 18.299,
-              "y": 409.507,
+              "y": 385.662,
               "size": 9.003
             },
             {
               "type": "bullet",
               "text": "Book enthusiast",
               "x": 18.299,
-              "y": 452.273,
+              "y": 428.428,
               "size": 9.003
             },
             {
               "type": "bullet",
               "text": "Scuba diver",
               "x": 18.299,
-              "y": 466.528,
+              "y": 442.684,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Passionate about hiking,\nskiing and the outdoors",
+              "text": "Passionate about hiking, skiing and the outdoors",
               "x": 18.299,
-              "y": 480.784,
+              "y": 456.939,
               "size": 9.003
             },
             {
               "type": "bullet",
-              "text": "Born in Scotland, lived in\nLondon, Amsterdam and\nSydney",
+              "text": "Born in Scotland, lived in London and Amsterdam and (soon!) Sydney",
               "x": 18.299,
-              "y": 509.294,
+              "y": 485.45,
               "size": 9.003
             }
           ]
@@ -455,7 +462,7 @@
       ],
       "main": [
         {
-          "section": "datadogContinued",
+          "section": "experienceContinued",
           "blocks": [
             {
               "type": "heading",
@@ -463,47 +470,45 @@
               "x": 164.306,
               "y": 46.338,
               "size": 14
-            },
+            }
+          ]
+        },
+        {
+          "section": "datadogContinued",
+          "blocks": [
             {
-              "type": "note",
-              "text": "Continued...",
-              "x": 164.306,
-              "y": 71.462,
+              "type": "bullet",
+              "text": "Developed and led the Global Sales DE&I strategy, partnering with senior leaders to embed inclusive talent practices and increase female representation by over 10% in two years.",
+              "x": 181.304,
+              "y": 66.593,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Benchmarked regional compensation structures using workforce analytics, driving\ntargeted salary-band adjustments that directly contributed to a 12% increase in employee\nengagement",
+              "text": "Benchmarked regional compensation structures using workforce analytics, driving targeted salary-band adjustments that directly contributed to a 12% increase in employee engagement",
               "x": 181.304,
-              "y": 85.717,
+              "y": 109.359,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Spearheaded the Global Sales DEI Strategy, increasing female representation across the\nsales organisation by over 10% in two years.",
+              "text": "Partnered with executive leaders to resolve high-risk employee relations matters, restructuring underperforming teams and driving performance management frameworks.",
               "x": 181.304,
-              "y": 128.483,
+              "y": 152.126,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Partnered with executive leaders to resolve high-risk employee relations matters,\nrestructuring underperforming teams and driving performance management frameworks.",
+              "text": "Built quarterly KPIs across performance, DEI, retention and ER, establishing data visibility and leadership accountability for the commercial executive team.",
               "x": 181.304,
-              "y": 156.994,
-              "size": 10.001
-            },
-            {
-              "type": "bullet",
-              "text": "Built quarterly KPIs across performance, DEI, retention and ER, establishing data visibility\nand leadership accountability for the commercial executive team.",
-              "x": 181.304,
-              "y": 185.504,
+              "y": 180.636,
               "size": 10.001
             },
             {
               "type": "bullet",
               "text": "Collaborated with CoEs to develop HR policies, programmes and processes.",
               "x": 181.304,
-              "y": 214.015,
+              "y": 209.147,
               "size": 10.001
             }
           ]
@@ -515,77 +520,91 @@
               "type": "title",
               "text": "HRBP, Northern Europe",
               "x": 169.946,
-              "y": 237.479,
+              "y": 229.402,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "Diageo, Amsterdam | September 2020 - September 2022",
               "x": 169.944,
-              "y": 249.689,
+              "y": 243.658,
               "size": 10.001
             },
             {
               "type": "note",
               "text": "Promotion from HR Coordinator",
               "x": 169.194,
-              "y": 265.795,
+              "y": 257.913,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Partnered with Commercial & Functional Leadership (approx. 300 employees).",
+              "text": "Partnered with Commercial & Functional Leadership across 300 employees.",
               "x": 181.304,
-              "y": 280.05,
+              "y": 272.169,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Advised leaders on complex ER cases, restructures, redundancies and formal\nconsultations with trade unions and Works Councils across multi-jurisdictional Northern\nEuropean markets.",
+              "text": "Led organisational effectiveness initiatives, redesigning business units, streamlining operating models and optimising headcount against commercial priorities.",
               "x": 181.304,
-              "y": 294.305,
+              "y": 286.424,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Led organisational effectiveness and initiatives to redesign business units, streamline\noperating models and optimise headcount allocation in alignment with long-term\ncommercial goals.",
+              "text": "Analysed workforce data to identify talent gaps, high-potential employees and drive data-backed talent reviews.",
               "x": 181.304,
-              "y": 337.072,
+              "y": 314.935,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Architected and executed the people strategy for the outsourcing of the Belgian sales\norganisation as part of a wider route-to-consumer transformation, managing\norganisational design, consultation, and workforce transition.",
+              "text": "Facilitated Situational Leadership training for managers and Inclusive Leadership workshops for employees, strengthening leadership capability and inclusive behaviours.",
               "x": 181.304,
-              "y": 379.838,
+              "y": 343.445,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Collaborated with Reward, Talent, L&D and Recruitment to deliver integrated people\nstrategies across performance management, compensation and capabilities.",
+              "text": "Hosted and moderated panel discussions with senior stakeholders and guest speakers on key organisational topics.",
               "x": 181.304,
-              "y": 422.604,
+              "y": 371.956,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Analysed regional workforce data to surface critical talent vulnerabilities, map high-\npotential capability and drive data-backed talent reviews.",
+              "text": "Owned the Northern Europe Commercial Graduate Programme, overseeing talent pipelines, rotational assignments and career progression.",
               "x": 181.304,
-              "y": 451.115,
+              "y": 400.467,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Sponsor of the Northern Europe Commercial Graduate Programme, overseeing talent\npipeline architecture, rotational programming and career progression.",
+              "text": "Designed and implemented regional DEI and wellbeing initiatives to improve diverse representation and employee retention.",
               "x": 181.304,
-              "y": 479.625,
+              "y": 428.978,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Designed and deployed regional DEI & holistic wellbeing frameworks, implementing\nstructured initiatives to increase diverse representation and employee retention.",
+              "text": "Advised leaders on complex ER, restructures, redundancies and formal consultations with trade unions and Works Councils across Northern Europe.",
               "x": 181.304,
-              "y": 508.136,
+              "y": 457.488,
+              "size": 10.001
+            },
+            {
+              "type": "bullet",
+              "text": "Led the people strategy for outsourcing the Belgian sales organisation, overseeing organisational design, consultation and workforce transition.",
+              "x": 181.304,
+              "y": 485.999,
+              "size": 10.001
+            },
+            {
+              "type": "bullet",
+              "text": "Collaborated with Reward, Talent, L&D and Recruitment to deliver integrated people strategies across performance management, compensation and capabilities",
+              "x": 181.304,
+              "y": 514.51,
               "size": 10.001
             }
           ]
@@ -597,28 +616,35 @@
               "type": "title",
               "text": "HR Coordinator, Europe Functions",
               "x": 165.25,
-              "y": 545.105,
+              "y": 549.021,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "Diageo London | August 2019 - September 2020",
               "x": 165.25,
-              "y": 556.765,
+              "y": 563.276,
               "size": 10.001
             },
             {
               "type": "bullet",
               "text": "Supporting employees in 20+ countries across Europe.",
               "x": 181.304,
-              "y": 576.623,
+              "y": 581.531,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Partnered with leaders & wider HR team to execute a large (3000+ employees) multi-\ncountry European restructure overseeing employee consultations, workforce\nredeployment, role placement and end-to-end redundancy process",
+              "text": "Partnered with leaders & wider HR team to execute a large (3000+ employees) multi-country European restructure overseeing employee consultations, workforce redeployment, role placement and end-to-end redundancy process",
               "x": 181.304,
-              "y": 590.878,
+              "y": 595.787,
+              "size": 10.001
+            },
+            {
+              "type": "bullet",
+              "text": "Co-led ERG ‘INC’, organising annual week-long events featuring guest speakers, panel discussions and workshops on inclusion and broader workplace topics.",
+              "x": 181.304,
+              "y": 638.553,
               "size": 10.001
             }
           ]
@@ -630,28 +656,28 @@
               "type": "title",
               "text": "Organisational Effectiveness Specialist",
               "x": 169.946,
-              "y": 642.602,
+              "y": 673.064,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "Diageo London | August 2018 - September 2019",
               "x": 168.586,
-              "y": 654.512,
+              "y": 687.319,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Introduced OrgVue to build global organisational effectiveness and workforce analytics\ncapabilities, delivering multi-year workforce planning frameworks and training HR teams\nacross international markets.",
+              "text": "Introduced OrgVue to build global organisational effectiveness and workforce analytics capabilities, delivering multi-year workforce planning frameworks and training HR teams across international markets.",
               "x": 177.078,
-              "y": 674.37,
+              "y": 705.574,
               "size": 10.001
             },
             {
               "type": "bullet",
-              "text": "Coordinated global multi-year succession planning and served as key partner to the\nsenior Grading Committee on executive job evaluation and role leveling.",
+              "text": "Coordinated global multi-year succession planning and served as key partner to the senior Grading Committee on executive job evaluation and role leveling.",
               "x": 177.078,
-              "y": 717.136,
+              "y": 748.34,
               "size": 10.001
             }
           ]
@@ -663,14 +689,14 @@
               "type": "title",
               "text": "HR Assistant",
               "x": 168.586,
-              "y": 754.605,
+              "y": 782.851,
               "size": 10.999
             },
             {
               "type": "meta",
               "text": "Maggie’s, Glasgow | January 2018 - August 2018",
               "x": 168.586,
-              "y": 766.004,
+              "y": 797.107,
               "size": 10.001
             }
           ]

@@ -120,7 +120,7 @@ function place(page, b, y, side, leading = L.lineHeight) {
   const lines = wrap(b.text, maxWidth, b.size, style);
   lines.forEach((text, i) => page.lines.push({text, x:b.x, y:y+i*leading, size:b.size, style,
     color:b.type==='title' ? L.ink : L.gray,
-    href:b.icon==='linkedin' ? 'https://www.linkedin.com/in/'+b.text.replace(/^\//,'') : null}));
+    href:b.icon==='linkedin' ? 'https://www.linkedin.com/in/'+b.text.replace(/\s/g,'').replace(/^\/?(?:linkedin\.com\/in\/)?/,'') : null}));
   if (b.type === 'heading') page.rules.push({x:b.x, y:y+4, end:side ? 133 : 560});
   if (b.type === 'bullet') page.bullets.push({x:b.x-(side ? 5 : 10), y:y-3, r:1.2});
   if (b.icon) page.icons.push({type:b.icon,x:9,y:y-8,size:10});
@@ -231,7 +231,12 @@ button.addEventListener('click',async()=>{
   button.disabled=true;status.textContent='';
   try {
     const cv=await loadCV();render(cv);
-    const pdf=await makePDF(cv,await loadPortrait(cv.profile.image));pdf.save('Kate_Macauley_CV.pdf');
+    const response=await fetch('src/Kate_Macauley_CV.pdf');
+    if(!response.ok)throw new Error('Could not load the CV PDF.');
+    const url=URL.createObjectURL(await response.blob());
+    const link=document.createElement('a');link.href=url;link.download='Kate_Macauley_CV.pdf';
+    document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),60000);
   } catch(error){status.textContent='PDF download failed: '+error.message;}
   finally {button.disabled=false;}
 });
